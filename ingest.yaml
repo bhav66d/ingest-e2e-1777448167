@@ -1,0 +1,14 @@
+version: "1"
+tables:
+  - name: smoke
+    source_file: mainframe/smoke_fixed.txt
+    encoding: utf-8
+    format: fixed_width
+    skip_header_lines: 0
+    fields:
+      - name: id
+        width: 3
+        type: N
+      - name: label
+        width: 5
+        type: X
